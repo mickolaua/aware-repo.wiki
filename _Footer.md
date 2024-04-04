@@ -1,0 +1,1 @@
+AWARE is a free software (c) Colin Pankov et al.
