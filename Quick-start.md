@@ -25,7 +25,7 @@ or if you place them in a file, read further.
 
 (Note, it is valid for sh/bash/zsh shells, and may differ for other shells)
 
-Go back to your aware.yaml, open it an text editor and find config:dev option, switch it to `true`. Also, set consumer:main:start_date to something like `2023-05-05T00:00:00` to be able to receive old messages. Find logger:verbosity option and set value to `DEBUG`. If you placed your credentials in a file, also change option config:dot_env_path to an actual path. Now, run AWARE like that:
+Go back to your `aware.yaml`, open it an text editor and find `config:dev` option, switch it to `true`. Also, set `consumer:main:start_date` to something like `2023-05-05T00:00:00` to be able to receive old messages. Find `logger:verbosity` option and set value to `DEBUG`. If you placed your credentials in a file, also change option config:dot_env_path to an actual path. Now, run AWARE like that:
 
 `python3 -m aware -T 1 -m test`
 
