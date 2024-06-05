@@ -4,5 +4,6 @@ Welcome to the AWARE wiki!
 
 Content:
 
-1. [Installation](https://github.com/mickolaua/aware-repo/wiki/Installation)
+- [Installation](https://github.com/mickolaua/aware-repo/wiki/Installation)
+- [Quick start](https://github.com/mickolaua/aware-repo/wiki/Quick-start) 
 
