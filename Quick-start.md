@@ -12,14 +12,14 @@ In order to receive alerts from GCN NASA Kafka broker, credentials must be set.
 
 # First run
 
-Run AWARE and make sure you can receive alert messages. Obtain a copy of configuration file `aware.yaml` from repository and place at convenient location. Then set environmental variable, so that AWARE could see the config:
+Run AWARE and make sure you can receive alert messages. Obtain a copy of the configuration file `aware.yaml` from repository and place at convenient location. Then set environmental variable, so that AWARE could see the config:
 
-export AWARE_CONFIG_FILE=<actual/path/to/aware.yaml>
+`export AWARE_CONFIG_FILE=<actual/path/to/aware.yaml>`
 
 Now one need to set NASA credentials (how to get them, read in **Getting credentials** section):
 
-export GCN_KAFKA_CLIENT_ID=<your actual id> \
-export GCN_KAFKA_CLIENT_SECRET=<your actual secret>
+`export GCN_KAFKA_CLIENT_ID=<your actual id>` \
+`export GCN_KAFKA_CLIENT_SECRET=<your actual secret>`
 
 or if you place them in a file, read further.
 
