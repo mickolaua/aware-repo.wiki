@@ -31,5 +31,11 @@ Go back to your `aware.yaml`, open it an text editor and find `config:dev` optio
 
 Above will run aware in test mode with a single thread for blocking operations (that are wrapped in `aiomisc.threaded`). See terminal window for messages.
 
+# Configuration
+A user may want to generate default config. To do that, run AWARE with `-d` option (note: `AWARE_CONFIG_FILE` variable should be set to preferable place).
+Example:
 
+`AWARE_CONFIG_FILE=<home/user/aware/default.yml>` python3 -m aware -d`
+
+Now, the default configuration is stored at `home/user/aware/default.yml`. If this file is already exist, only not overwritten options will have default values. So, make sure the file is empty or not exist.
 
