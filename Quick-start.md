@@ -8,7 +8,12 @@ In order to receive alerts from GCN NASA Kafka broker, credentials must be set.
 - Type in you favorite credential name, e.g. `GRB-Pipeline`
 - Then click on `Create New Credentials`
 - Now select your credentials and choose a random notice type by checking it, and click on `Generate code` at the bottom of the page
-- After that, copy and store somewhere values of variables `client_id` and `client_secret`, they will be needed later (e.g. place them in .env file on different lines)
+- After that, copy and store somewhere values of variables `client_id` and `client_secret`, they will be needed later. E.g. place them in .env file on different lines:
+
+```
+GCN_KAFKA_CLIENT_ID=<your actual id>
+GCN_KAFKA_CLIENT_SECRET=<your actual secret>
+```
 
 # First run
 
