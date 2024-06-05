@@ -8,4 +8,28 @@ In order to receive alerts from GCN NASA Kafka broker, credentials must be set.
 - Type in you favorite credential name, e.g. `GRB-Pipeline`
 - Then click on `Create New Credentials`
 - Now select your credentials and choose a random notice type by checking it, and click on `Generate code` at the bottom of the page
-- After that, copy and store somewhere values of variables `client_id` and `client_secret`, they will be needed later
+- After that, copy and store somewhere values of variables `client_id` and `client_secret`, they will be needed later (e.g. place them in .env file on different lines)
+
+# First run
+
+Run AWARE and make sure you can receive alert messages. Obtain a copy of configuration file `aware.yaml` from repository and place at convenient location. Then set environmental variable, so that AWARE could see the config:
+
+export AWARE_CONFIG_FILE=<actual/path/to/aware.yaml>
+
+Now one need to set NASA credentials (how to get them, read in **Getting credentials** section):
+
+export GCN_KAFKA_CLIENT_ID=<your actual id> \
+export GCN_KAFKA_CLIENT_SECRET=<your actual secret>
+
+or if you place them in a file, read further.
+
+(Note, it is valid for sh/bash/zsh shells, and may differ for other shells)
+
+Go back to your aware.yaml, open it an text editor and find config:dev option, switch it to `true`. Also, set consumer:main:start_date to something like `2023-05-05T00:00:00` to be able to receive old messages. Find logger:verbosity option and set value to `DEBUG`. If you placed your credentials in a file, also change option config:dot_env_path to an actual path. Now, run AWARE like that:
+
+`python3 -m aware -T 1 -m test`
+
+Above will run aware in test mode with a single thread for blocking operations (that are wrapped in `aiomisc.threaded`). See terminal window for messages.
+
+
+
